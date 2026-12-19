@@ -1,6 +1,6 @@
 cask "hearth" do
-  version "0.1.6"
-  sha256 "ede5421cd6a9ed1c128db0757c0e3e7b45d0be4a5975ebf6a335f3d99c2aefed"
+  version "0.1.7"
+  sha256 "3d014c07db01fb86030b626a7a5b1c377e1cd45b0b792a2ada30d251fd9fda3e"
 
   url "https://github.com/warrenseine/hearth/releases/download/v#{version}/Hearth-#{version}.zip"
   name "Hearth"
